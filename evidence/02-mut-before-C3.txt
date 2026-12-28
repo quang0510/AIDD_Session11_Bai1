@@ -1,0 +1,17 @@
+﻿
+> test
+> node --test
+
+trạng thái nhận được: 409
+✔ C1: chặn đặt trùng giờ (484.9609ms)
+✔ C2: thiếu nội dung thì từ chối (19.3482ms)
+✔ C3: không cho lặp quá 12 tuần (34.9047ms)
+✔ C4: hai lịch liền kề đều được nhận (1.2734ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1381.26

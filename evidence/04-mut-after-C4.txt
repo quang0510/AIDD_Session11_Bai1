@@ -1,0 +1,36 @@
+﻿
+> test
+> node --test
+
+✔ C1: chặn đặt trùng giờ (863.0653ms)
+✔ C2: thiếu nội dung thì từ chối (45.5919ms)
+✔ C3: không cho lặp quá 12 tuần (59.4682ms)
+✖ C4: hai lịch liền kề đều được nhận (49.21ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1641.3505
+
+✖ failing tests:
+
+test at tests\booking-rules.test.js:40:1
+✖ C4: hai lịch liền kề đều được nhận (49.21ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  409 !== 201
+  
+      at TestContext.<anonymous> (file:///C:/Rikkei/hk5/aid/ss11/ex01/app/tests/booking-rules.test.js:45:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 409,
+    expected: 201,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
